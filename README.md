@@ -131,8 +131,14 @@ Worked on frontend features, reusable CRM components, API integrations and docum
 
 ---
 
-### `while (alive) { learn(); build(); experiment(); }`
+<div align="center">
+
+### 🌌 END OF TRANSMISSION
 
 **Thanks for visiting my profile!** 🚀
 
-\</div>
+`while (alive) { learn(); build(); experiment(); }`
+
+![Made with curiosity](https://img.shields.io/badge/MADE_WITH-CURIOSITY-22C55E?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
