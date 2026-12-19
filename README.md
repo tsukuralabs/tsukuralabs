@@ -22,103 +22,165 @@
 </div>
 
 
-## 🧬 About Me
+## 🧑‍🚀 Developer Profile
 
-```javascript
-const rohit = {
-    role: "Software Engineer",
-    education: "BCA Graduate",
-    interests: [
-        "Backend Engineering",
-        "System Design",
-        "Software Architecture",
-        "Problem Solving"
-    ],
-    currentlyExploring: [
-        "Node.js",
-        "Express.js",
-        "MySQL",
-        "Database Transactions"
-    ],
-    mindset: "Build. Break. Understand. Improve."
-};
-```
+\<table>
+\<tr>
+\<td width="60%" valign="top">
 
-I enjoy understanding how software works beneath the surface — from frontend interactions to backend architecture, APIs and databases.
+### Hey, I'm Rohit! 👋
 
-Currently exploring the engineering principles behind reliable and scalable applications.
+A software engineer who enjoys building things, solving problems and understanding how systems work behind the scenes.
+
+🎓 BCA Graduate
+
+💻 Web & Mobile Application Development
+
+⚙️ Exploring Backend Engineering
+
+🧠 Interested in System Design & Architecture
+
+🚀 Always experimenting with new ideas.
+
+\</td> \<td width="40%" align="center">
+
+\<img src="[https://skillicons.dev/icons?i=js,ts,react,nodejs,mysql&perline=2](https://skillicons.dev/icons?i=js,ts,react,nodejs,mysql\&perline=2)" width="160" alt="Technology icons" />
+
+**CURRENT STATUS**
+
+\<img src="[https://img.shields.io/badge/STATUS-LEARNING\_&\_BUILDING-22C55E?style=for-the-badge](https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-22C55E?style=for-the-badge)" />
+
+\<img src="[https://img.shields.io/badge/MODE-ENGINEERING-0EA5E9?style=for-the-badge](https://img.shields.io/badge/MODE-ENGINEERING-0EA5E9?style=for-the-badge)" />
+
+\</td> \</tr> \</table>
+
+---
 
 ## ⚡ Technology Arsenal
 
-**Languages**
+\<p align="center"> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" /> \<img src="[https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" /> \<img src="[https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" /> \</p>
 
-\<p> \<img src="[https://skillicons.dev/icons?i=js,ts,sql](https://skillicons.dev/icons?i=js,ts,sql)" /> \</p>
+---
 
-**Frontend & Mobile**
+## 🔬 Engineering Lab
 
-\<p> \<img src="[https://skillicons.dev/icons?i=react,redux,html,css](https://skillicons.dev/icons?i=react,redux,html,css)" /> \</p>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**Backend & Database**
+### ⚙️ Backend Engineering
 
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,mysql](https://skillicons.dev/icons?i=nodejs,express,mysql)" /> \</p>
+- REST API development
+- Express.js middleware
+- Authentication & authorization
+- SQL and database design
+- ACID and transactions
+- Database migrations
 
-**Development Tools**
+\</td>
+\<td width="50%" valign="top">
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" /> \</p>
+### 🧠 Problem Solving
 
-## 🔬 Current Experiments
+- Data Structures & Algorithms
+- JavaScript fundamentals
+- Object-oriented programming
+- Software architecture
+- Performance optimization
+- Writing maintainable code
 
-| Research Area        | What I'm exploring                       |
-| -------------------- | ---------------------------------------- |
-| Backend Engineering  | Express.js, middleware, API architecture |
-| Database Engineering | MySQL, ACID, transactions, migrations    |
-| System Design        | Scalability, reliability, architecture   |
-| Problem Solving      | Data structures and algorithms           |
+\</td>
+\</tr>
+\</table>
 
-## 🚀 Featured Projects
+---
 
-**01 / Expense Tracker**
+## 🚀 Featured Experiments
 
-Backend-focused expense management system exploring database transactions, authentication and production-oriented backend practices.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**02 / RideMate**
+### 💸 Expense Tracker
 
-React Native application built with TypeScript, Redux Toolkit and REST API integration.
+\<kbd>BACKEND ENGINEERING\</kbd>
 
-**03 / Chat Application**
+An expense management system focused on backend architecture, MySQL, transactions, authentication and reliable data operations.
 
-Full-stack application with separate frontend and backend architecture.
+**Stack:** Node.js · Express · MySQL
 
-## 📊 GitHub Analytics
+\</td>
+\<td width="50%" valign="top">
+
+### 🚗 RideMate
+
+\<kbd>MOBILE DEVELOPMENT\</kbd>
+
+A React Native application featuring authentication, API integration, reusable components and state management.
+
+**Stack:** React Native · TypeScript · Redux Toolkit
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 💬 Chat Application
+
+\<kbd>FULL-STACK DEVELOPMENT\</kbd>
+
+A full-stack chat application with separate frontend and backend projects, user authentication and messaging functionality.
+
+**Stack:** React · TypeScript · Node.js
+
+\</td> \<td width="50%" valign="top">
+
+### 🏗️ ReadyShift
+
+\<kbd>PROFESSIONAL EXPERIENCE\</kbd>
+
+Worked on application features involving frontend development, API integration and reusable UI components.
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 📊 GitHub Command Center
 
 \<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=tsukuralabs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E](https://github-readme-stats.vercel.app/api?username=tsukuralabs\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22C55E\&icon_color=22C55E)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=tsukuralabs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=tsukuralabs\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22C55E\&icon_color=22C55E\&text_color=C9D1D9)" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tsukuralabs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E](https://github-readme-stats.vercel.app/api/top-langs/?username=tsukuralabs\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22C55E)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tsukuralabs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=tsukuralabs\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22C55E\&text_color=C9D1D9)" />
 
-\<img src="[https://streak-stats.demolab.com?user=tsukuralabs&theme=tokyonight&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E](https://streak-stats.demolab.com?user=tsukuralabs\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=22C55E\&fire=22C55E\&currStreakLabel=22C55E)" />
+\<img width="70%" src="[https://streak-stats.demolab.com?user=tsukuralabs&theme=tokyonight&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E](https://streak-stats.demolab.com?user=tsukuralabs\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=22C55E\&fire=22C55E\&currStreakLabel=22C55E)" />
 
 \</div>
 
-## 🐍 Contribution Protocol
+---
+
+## 🐍 Contribution Activity
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/tsukuralabs/tsukuralabs/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/tsukuralabs/tsukuralabs/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation" />
+\<img src="[https://raw.githubusercontent.com/tsukuralabs/tsukuralabs/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/tsukuralabs/tsukuralabs/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution activity" />
 
 \</div>
 
-## 🤝 Connect With Me
+---
 
 \<div align="center">
 
-\<a href="[https://www.linkedin.com/in/rohitsingh1912](https://www.linkedin.com/in/rohitsingh1912)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
-\<a href="[https://rohitbuilds.vercel.app](https://rohitbuilds.vercel.app)">\<img src="[https://img.shields.io/badge/Portfolio-22C55E?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-22C55E?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a>
-\<a href="[https://leetcode.com/u/iknowrohit19/](https://leetcode.com/u/iknowrohit19/)">\<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />\</a>
+### 🌌 END OF TRANSMISSION
 
-### `while(alive) { learn(); build(); repeat(); }`
+**Thanks for visiting my corner of the internet.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071A13,50:123C2C,100:071A13&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:071A13,50:123C2C,100:071A13\&height=100\&section=footer)" width="100%" />
+`BUILD` · `LEARN` · `EXPERIMENT` · `REPEAT`
+
+\<img src="[https://img.shields.io/badge/Made_with-CURIOSITY-22C55E?style=for-the-badge&logo=github](https://img.shields.io/badge/Made_with-CURIOSITY-22C55E?style=for-the-badge\&logo=github)" />
+
+\</div>
 
 \</div>
