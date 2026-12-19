@@ -22,165 +22,117 @@
 </div>
 
 
+
 ## 🧑‍🚀 Developer Profile
 
-\<table>
-\<tr>
-\<td width="60%" valign="top">
+> Exploring the intersection of software engineering, problem-solving and product development.
 
-### Hey, I'm Rohit! 👋
+Hey! I'm Rohit, a BCA graduate and software developer interested in building practical software and understanding the systems behind it.
 
-A software engineer who enjoys building things, solving problems and understanding how systems work behind the scenes.
-
-🎓 BCA Graduate
-
-💻 Web & Mobile Application Development
-
-⚙️ Exploring Backend Engineering
-
-🧠 Interested in System Design & Architecture
-
-🚀 Always experimenting with new ideas.
-
-\</td> \<td width="40%" align="center">
-
-\<img src="[https://skillicons.dev/icons?i=js,ts,react,nodejs,mysql&perline=2](https://skillicons.dev/icons?i=js,ts,react,nodejs,mysql\&perline=2)" width="160" alt="Technology icons" />
-
-**CURRENT STATUS**
-
-\<img src="[https://img.shields.io/badge/STATUS-LEARNING\_&\_BUILDING-22C55E?style=for-the-badge](https://img.shields.io/badge/STATUS-LEARNING_&_BUILDING-22C55E?style=for-the-badge)" />
-
-\<img src="[https://img.shields.io/badge/MODE-ENGINEERING-0EA5E9?style=for-the-badge](https://img.shields.io/badge/MODE-ENGINEERING-0EA5E9?style=for-the-badge)" />
-
-\</td> \</tr> \</table>
+| 🧑‍💻 Identity | 🔬 Interests |
+|:---|:---|
+| Software Engineer | Backend Engineering |
+| Web & Mobile Developer | System Design |
+| Full-Stack Developer | Database Engineering |
+| Problem Solver | Software Architecture |
 
 ---
 
 ## ⚡ Technology Arsenal
 
-\<p align="center"> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" /> \<img src="[https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" /> \<img src="[https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" /> \</p>
+**Languages & Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
+
+**Tools & Workflow**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🔬 Engineering Lab
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### ⚙️ Backend Engineering
-
-- REST API development
-- Express.js middleware
-- Authentication & authorization
-- SQL and database design
-- ACID and transactions
-- Database migrations
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🧠 Problem Solving
-
-- Data Structures & Algorithms
-- JavaScript fundamentals
-- Object-oriented programming
-- Software architecture
-- Performance optimization
-- Writing maintainable code
-
-\</td>
-\</tr>
-\</table>
+| Research Division | Current Focus |
+|:---|:---|
+| ⚙️ Backend Systems | Express.js, middleware, REST APIs |
+| 🗄️ Database Engineering | MySQL, ACID, transactions, migrations |
+| 🧠 Problem Solving | JavaScript, DSA, algorithms |
+| 🏗️ Software Architecture | Maintainability, scalability, clean code |
 
 ---
 
-## 🚀 Featured Experiments
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+## 🚀 Featured Projects
 
 ### 💸 Expense Tracker
+`BACKEND ENGINEERING`
 
-\<kbd>BACKEND ENGINEERING\</kbd>
+Exploring production-oriented backend development through expense management, authentication, database transactions and MySQL.
 
-An expense management system focused on backend architecture, MySQL, transactions, authentication and reliable data operations.
-
-**Stack:** Node.js · Express · MySQL
-
-\</td>
-\<td width="50%" valign="top">
+**Technologies:** Node.js · Express.js · MySQL
 
 ### 🚗 RideMate
+`MOBILE APPLICATION`
 
-\<kbd>MOBILE DEVELOPMENT\</kbd>
+A React Native application with authentication, API integration, reusable components and centralized state management.
 
-A React Native application featuring authentication, API integration, reusable components and state management.
-
-**Stack:** React Native · TypeScript · Redux Toolkit
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+**Technologies:** React Native · TypeScript · Redux Toolkit
 
 ### 💬 Chat Application
+`FULL-STACK DEVELOPMENT`
 
-\<kbd>FULL-STACK DEVELOPMENT\</kbd>
+A full-stack chat application with separate frontend and backend implementations and user authentication.
 
-A full-stack chat application with separate frontend and backend projects, user authentication and messaging functionality.
-
-**Stack:** React · TypeScript · Node.js
-
-\</td> \<td width="50%" valign="top">
+**Technologies:** React · TypeScript · Node.js
 
 ### 🏗️ ReadyShift
+`PROFESSIONAL DEVELOPMENT EXPERIENCE`
 
-\<kbd>PROFESSIONAL EXPERIENCE\</kbd>
-
-Worked on application features involving frontend development, API integration and reusable UI components.
-
-\</td>
-\</tr>
-\</table>
+Worked on frontend features, reusable CRM components, API integrations and document-related workflows.
 
 ---
 
 ## 📊 GitHub Command Center
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tsukuralabs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=tsukuralabs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=22C55E&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=tsukuralabs\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22C55E\&icon_color=22C55E\&text_color=C9D1D9)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tsukuralabs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tsukuralabs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=tsukuralabs\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=22C55E\&text_color=C9D1D9)" />
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=tsukuralabs&theme=tokyonight&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E](https://streak-stats.demolab.com?user=tsukuralabs\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=22C55E\&fire=22C55E\&currStreakLabel=22C55E)" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=tsukuralabs&theme=tokyonight&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E)
 
 ---
 
 ## 🐍 Contribution Activity
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/tsukuralabs/tsukuralabs/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/tsukuralabs/tsukuralabs/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution activity" />
-
-\</div>
+![Contribution Snake](https://raw.githubusercontent.com/tsukuralabs/tsukuralabs/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
-\<div align="center">
+## 🌐 Find Me Across The Internet
 
-### 🌌 END OF TRANSMISSION
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://rohitbuilds.vercel.app)
 
-**Thanks for visiting my corner of the internet.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohitsingh1912)
 
-`BUILD` · `LEARN` · `EXPERIMENT` · `REPEAT`
+[![LeetCode](https://img.shields.io/badge/LeetCode-250%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/iknowrohit19/)
 
-\<img src="[https://img.shields.io/badge/Made_with-CURIOSITY-22C55E?style=for-the-badge&logo=github](https://img.shields.io/badge/Made_with-CURIOSITY-22C55E?style=for-the-badge\&logo=github)" />
+---
 
-\</div>
+### `while (alive) { learn(); build(); experiment(); }`
+
+**Thanks for visiting my profile!** 🚀
 
 \</div>
