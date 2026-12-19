@@ -1,23 +1,26 @@
-\<!-- HEADER -->
 
-\<div align="center">
+<div align="center">
 
 # 👨‍💻 ROHIT SINGH
 
-### `Software Engineer` · `Full-Stack Developer` · `Problem Solver`
+### Software Engineer · Full-Stack Developer · Problem Solver
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Building+things+that+actually+work.;Turning+ideas+into+software.;Exploring+the+science+behind+backend+systems.;Debugging+today%2C+engineering+tomorrow](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=3000\&pause=1000\&color=22C55E\&center=true\&vCenter=true\&width=650\&lines=Building+things+that+actually+work.;Turning+ideas+into+software.;Exploring+the+science+behind+backend+systems.;Debugging+today%2C+engineering+tomorrow)." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Building+things+that+actually+work.;Turning+ideas+into+software.;Exploring+backend+engineering.;Build.+Break.+Understand.+Improve." alt="Typing SVG" />
 
-\<p>
-&#x20; \<a href="[https://rohitbuilds.vercel.app](https://rohitbuilds.vercel.app)">\<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit-22C55E?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit-22C55E?style=for-the-badge)" />\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/rohitsingh1912](https://www.linkedin.com/in/rohitsingh1912)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
-&#x20; \<a href="[https://leetcode.com/u/iknowrohit19/](https://leetcode.com/u/iknowrohit19/)">\<img src="[https://img.shields.io/badge/LeetCode-250%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-250%2B_Problems-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />\</a>
-&#x20; \<a href="[https://github.com/tsukuralabs](https://github.com/tsukuralabs)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />\</a>
-\</p>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:071A13,50:123C2C,100:071A13&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:071A13,50:123C2C,100:071A13\&height=3\&section=header)" width="100%" />
+<a href="https://rohitbuilds.vercel.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit-22C55E?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/rohitsingh1912">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/iknowrohit19/">
+  <img src="https://img.shields.io/badge/LEETCODE-250%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
-\</div>
+</div>
+
 
 ## 🧬 About Me
 
