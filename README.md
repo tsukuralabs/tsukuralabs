@@ -98,11 +98,6 @@ A full-stack chat application with separate frontend and backend implementations
 
 **Technologies:** React · TypeScript · Node.js
 
-### 🏗️ ReadyShift
-`PROFESSIONAL DEVELOPMENT EXPERIENCE`
-
-Worked on frontend features, reusable CRM components, API integrations and document-related workflows.
-
 ---
 
 ## 📊 GitHub Command Center
